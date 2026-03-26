@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags: []
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - 
+  - 
+  - 
+  - 
+  - VFX
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - Tiles
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Background
+    uniqueID: 2636357797
+    locked: 0
+  - name: Tiles
+    uniqueID: 1486635261
+    locked: 0
+  - name: VFX
+    uniqueID: 967582739
+    locked: 0
+  - name: Border
+    uniqueID: 1249809747
+    locked: 0
+  - name: Obstacles
+    uniqueID: 961556805
+    locked: 0
+  m_RenderingLayers:
+  - Default
